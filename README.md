@@ -43,8 +43,6 @@ Program terdiri dari **satu file client** dan **empat jenis implementasi server*
 
 ## Screenshot Hasil
 
-*(Ganti teks di bawah ini dengan gambar screenshot Anda menggunakan format Markdown `![Deskripsi](path/ke/gambar.jpg)`)*
-
 1.  ![sync-Koneksi Multi-Client & Chat Broadcast](https://github.com/nafkhanzam-classrooms/g01-tcp-file-server-mandy-dan-jafar/blob/JafKrim/image/no_1/server-sync.png)
     ![select-Koneksi Multi-Client & Chat Broadcast](https://github.com/nafkhanzam-classrooms/g01-tcp-file-server-mandy-dan-jafar/blob/JafKrim/image/no_1/server-select.png)
     ![poll-Koneksi Multi-Client & Chat Broadcast](https://github.com/nafkhanzam-classrooms/g01-tcp-file-server-mandy-dan-jafar/blob/JafKrim/image/no_1/server-poll.png)
